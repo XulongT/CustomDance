@@ -134,6 +134,16 @@ CustomDance/
 
 ### ▶️ Run CustomDance
 
+From the repository root, run the offline setup check after preparing the data:
+
+```bash
+python scripts/check_install.py
+```
+
+The script reports the environment, CUDA and required asset checks as JSON without
+calling the OpenAI API. Add `--models` to also load the retrieval and completion
+models and verify that their assets can be used.
+
 Create your local configuration:
 
 ```bash
